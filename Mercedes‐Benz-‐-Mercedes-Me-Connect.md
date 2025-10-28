@@ -1,6 +1,6 @@
  Mercedes Me
 
-<img width="3200" height="1200" alt="image" src="https://github.com/user-attachments/assets/2f1deda6-47e2-41b9-986b-bdbaa82d273c" />
+<img width="1600" height="600" alt="image" src="https://github.com/user-attachments/assets/2f1deda6-47e2-41b9-986b-bdbaa82d273c" />
 
 
 Services:
@@ -24,7 +24,7 @@ Key Features:
     Wi-Fi hotspot (on equipped models)
     Destination download from smartphone
 
-<img width="2160" height="800" alt="image" src="https://github.com/user-attachments/assets/ab9897dd-9544-4163-b910-52c3a3c3ebfd" />
+<img width="1000" height="300" alt="image" src="https://github.com/user-attachments/assets/ab9897dd-9544-4163-b910-52c3a3c3ebfd" />
 
 
 Data Collected:

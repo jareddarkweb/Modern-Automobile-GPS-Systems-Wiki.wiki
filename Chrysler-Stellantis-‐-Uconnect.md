@@ -46,4 +46,23 @@ Pull the headlight switch out and look inside with a light at the green can bus 
 https://www.ram-trx.com/threads/purchased-a-%E2%80%9Crecovered%E2%80%9D-stolen-trx-gps-and-carplay-dont-work.17628/
 
 
-<img width="900" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469525652-webp.32792/" />
+<img width="700" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469525652-webp.32792/" />
+
+
+<img width="700" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469555629-webp.32793//" />
+
+
+<img width="700" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469636505-webp.32794/" />
+
+
+<img width="700" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469738472-webp.32795/" />
+
+
+<img width="700" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469839463-webp.32797/" />
+
+
+
+
+
+
+

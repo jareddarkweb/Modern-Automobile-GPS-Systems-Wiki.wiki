@@ -44,3 +44,6 @@ RAM TRX Method
 Pull the headlight switch out and look inside with a light at the green can bus bar and see if they are all plugged in or a wire pulled from one. Thats how they disable gps/wireless card fast when they steal them
 
 https://www.ram-trx.com/threads/purchased-a-%E2%80%9Crecovered%E2%80%9D-stolen-trx-gps-and-carplay-dont-work.17628/
+
+
+<img width="900" height="430" alt="image" src="https://www.ram-trx.com/attachments/1643469525652-webp.32792/" />

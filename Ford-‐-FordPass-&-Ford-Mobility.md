@@ -51,8 +51,7 @@ Dealer-Installed Trackers: Many 2023 F-150s, especially those new on the lot, ma
 
 How to perform Master-Reset on ford lighting 2023 and associated models 
 
-[[Nameofwikipage|Link Text]]
 
 
-
+[How to perform master reset on Ford lightening 2023 and similar models](https://github.com/jareddarkweb/Modern-Automobile-GPS-Systems-Wiki/wiki/Master%E2%80%90Reset)
 

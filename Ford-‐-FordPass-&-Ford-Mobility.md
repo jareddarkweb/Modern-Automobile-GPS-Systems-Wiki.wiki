@@ -43,3 +43,8 @@ Data Collected:
     Connected services usage patterns
 
 Subscription Required: No monthly fee for basic FordPass features; premium features may require subscription
+
+
+Stolen Vehicle Services: Ford offers "Stolen Vehicle Services" which can assist in tracking, though some features like "Vehicle Locate" are disabled while the vehicle is in motion.
+Dealer-Installed Trackers: Many 2023 F-150s, especially those new on the lot, may have third-party GPS trackers (e.g., Spireon) installed by dealers. These are sometimes left in the vehicle and can be found attached to the OBDII port. 
+
